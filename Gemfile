@@ -63,7 +63,7 @@ gem "mission_control-jobs"
 
 # Epub management
 gem "nokogiri"
-gem "rubyzip", "~> 3.7"
+gem "rubyzip", "~> 3.8"
 
 # Streaming zip downloads (constant memory)
 gem "zip_kit", "~> 6.5"
